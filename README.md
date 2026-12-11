@@ -10,7 +10,7 @@
 $ cat about_me.txt
 ```
 ```yaml
-name:      YOUR NAME
+name:      Anurag Raut
 role:      Technical Support Engineer | AWS DevOps Engineer
 os:        Linux (daily driver)
 languages: [Python, Bash]
